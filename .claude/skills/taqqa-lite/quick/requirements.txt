@@ -1,0 +1,6 @@
+pillow
+arabic-reshaper
+python-bidi
+numpy
+# اختياري، فقط لمزامنة صوتك مع المشاهد:
+# faster-whisper
